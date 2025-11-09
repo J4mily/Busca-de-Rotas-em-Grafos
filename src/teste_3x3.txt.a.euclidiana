@@ -1,0 +1,8 @@
+ALGORITIMO: A*
+HEURISTICA: Euclidiana
+ORIGEM: (0,0)
+DESTINO: (1,2)
+CAMINHO: (0,0) -> (0,1) -> (0,2) -> (1,2)
+CUSTO: 3.00
+NOS EXPANDIDOS: 4
+TEMPO (ms): 0.00
